@@ -1,1 +1,2 @@
 Hello SSAFY 
+git 공부 중
