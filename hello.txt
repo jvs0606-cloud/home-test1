@@ -1,2 +1,3 @@
 Hello SSAFY 
 git 공부 중
+git 어렵다.
